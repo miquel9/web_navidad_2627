@@ -1,0 +1,685 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #004400;
+    background-image: repeating-linear-gradient(
+        45deg,
+        #8b0000,
+        #8b0000 20px,
+        #006400 20px,
+        #006400 40px
+    );
+    font-family: "Comic Sans MS", "Chalkboard SE", cursive, sans-serif;
+    color: #ffff00;
+    text-align: center;
+    margin: 0;
+    padding: 15px;
+    cursor: crosshair;
+    overflow-x: hidden;
+}
+
+.contenedor-cutre {
+    background-color: #000080;
+    border: 10px ridge #ffd700;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 20px;
+    box-shadow: 15px 15px 0px #ff00ff;
+}
+
+.marquesina-barra {
+    overflow: hidden;
+    white-space: nowrap;
+    border: 3px solid #ffffff;
+    padding: 6px 0;
+    margin-bottom: 14px;
+}
+
+.marquesina-roja {
+    background-color: #ff0000;
+    color: #ffff00;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.marquesina-negra {
+    background-color: #000000;
+    border-color: #ffd700;
+    margin-top: 16px;
+    margin-bottom: 0;
+}
+
+.marquesina-texto {
+    display: inline-block;
+    padding-left: 100%;
+    animation: deslizar-texto 18s linear infinite;
+}
+
+.marquesina-verde {
+    color: #00ff00;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+@keyframes deslizar-texto {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+.cabecera-clasica {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin: 6px 0;
+}
+
+.titulo-carta {
+    color: #ffff00;
+    font-size: 20px;
+    margin: 18px 0 10px;
+}
+
+.zona-botones-inicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin: 14px 0 10px;
+}
+
+.fila-botones-secundarios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.boton-juegos {
+    display: inline-block;
+    background-color: #ffcc00;
+    color: #000000;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 18px;
+    border: 4px outset #ffffff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.boton-juegos:active {
+    border-style: inset;
+}
+
+.barra-volver {
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+.barra-volver a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.cabecera-retro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 10px;
+}
+
+.cabecera-titulos {
+    flex: 1;
+    min-width: 0;
+}
+
+.icono-santa {
+    flex-shrink: 0;
+    image-rendering: pixelated;
+}
+
+h1 {
+    font-size: 38px;
+    color: #00ff00;
+    text-shadow: 3px 3px 0px #ff0000, -2px -2px 0px #0000ff;
+    animation: parpadeo 0.8s infinite;
+    margin: 8px 0 12px;
+    line-height: 1.15;
+}
+
+@keyframes parpadeo {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.65; transform: scale(1.02); }
+}
+
+.wordart-caja {
+    background-color: #000044;
+    border: 3px dashed #00ffff;
+    padding: 8px 12px;
+    margin: 10px 0;
+}
+
+.wordart {
+    background-image: linear-gradient(to right, #ff5555, #ffaa00, #ffff00, #00ff00, #00ffff, #ff66ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-size: 26px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.intro-cian {
+    font-size: 18px;
+    color: #00ffff;
+    line-height: 1.5;
+    margin: 14px 0;
+}
+
+.panel-control-retro {
+    background-color: #000044;
+    border: 3px inset #00ffff;
+    padding: 12px;
+    margin: 16px 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.controles-ambiente {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.boton-mini {
+    background-color: #c0c0c0;
+    color: #000000;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 6px 10px;
+    border: 3px outset #ffffff;
+    cursor: pointer;
+}
+
+.boton-mini:active {
+    border-style: inset;
+}
+
+.cuenta-atras-caja {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.etiqueta-lcd {
+    font-size: 13px;
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+.contador-lcd {
+    background-color: #000000;
+    color: #00ff00;
+    font-family: "Courier New", monospace;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border: 2px inset #808080;
+}
+
+.caja-seccion {
+    background-color: #000055;
+    border: 5px groove #00ffff;
+    padding: 18px;
+    margin: 22px 0;
+}
+
+.caja-seccion h2 {
+    background-color: #ffd700;
+    color: #000000;
+    border: 3px solid #000000;
+    padding: 8px 12px;
+    margin: 0 0 14px;
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.caja-seccion h3 {
+    color: #ffff00;
+    font-size: 20px;
+    margin: 18px 0 10px;
+}
+
+.icono-inline {
+    vertical-align: middle;
+}
+
+.texto-instruccion {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.45;
+    margin: 0 0 12px;
+}
+
+.arbol-ascii {
+    font-family: "Courier New", monospace;
+    font-size: 16px;
+    line-height: 1.15;
+    color: #00ff00;
+    background-color: #000000;
+    border: 4px dotted #ff0000;
+    display: inline-block;
+    padding: 15px 22px;
+    margin: 8px 0 14px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.arbol-ascii pre {
+    margin: 0;
+}
+
+.luz-estrella { color: #ffff00; }
+.luz-roja { color: #ff4444; }
+.luz-cian { color: #00ffff; }
+.luz-magenta { color: #ff55ff; }
+.luz-amarilla { color: #ffff00; }
+.etiqueta-cafe { color: #ffffff; }
+
+.luces-activas .luz-estrella { animation: destello 0.9s infinite alternate; }
+.luces-activas .luz-roja { animation: destello 0.6s infinite alternate; }
+.luces-activas .luz-cian { animation: destello 0.75s 0.2s infinite alternate; }
+.luces-activas .luz-magenta { animation: destello 0.85s 0.4s infinite alternate; }
+.luces-activas .luz-amarilla { animation: destello 0.7s 0.1s infinite alternate; }
+
+@keyframes destello {
+    0% { opacity: 1; text-shadow: 0 0 8px currentColor; }
+    100% { opacity: 0.25; text-shadow: none; }
+}
+
+.tabla-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-deseos {
+    width: 100%;
+    border: 5px solid #ff00ff;
+    border-collapse: collapse;
+    background-color: #ffffcc;
+    color: #000000;
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.tabla-deseos th {
+    background-color: #ff9900;
+    color: #000000;
+    border: 2px solid #000000;
+    padding: 10px;
+}
+
+.tabla-deseos td {
+    border: 2px solid #000000;
+    padding: 9px;
+    text-align: left;
+}
+
+.tabla-deseos tbody tr:nth-child(even) {
+    background-color: #fff3b0;
+}
+
+.marcador-juego {
+    background-color: #000000;
+    color: #00ff00;
+    font-family: "Courier New", monospace;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 14px;
+    border: 3px solid #ffffff;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.botones-juego {
+    margin-bottom: 10px;
+}
+
+#juegoCanvas {
+    background-color: #000000;
+    border: 4px solid #00ff00;
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    touch-action: none;
+}
+
+.slots-caja {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.rodillo {
+    background-color: #ffffff;
+    color: #000000;
+    border: 5px inset #888888;
+    font-size: 28px;
+    font-weight: bold;
+    width: 110px;
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.resultado-slots {
+    background-color: #000000;
+    color: #ffff00;
+    padding: 10px 14px;
+    font-size: 17px;
+    font-weight: bold;
+    border: 2px dashed #ffff00;
+    margin-top: 12px;
+    min-height: 44px;
+}
+
+.grupo-botones-extras {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.boton-normal {
+    background-color: #00ff00;
+    color: #000000;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 18px;
+    border: 4px outset #ffff00;
+    cursor: pointer;
+}
+
+.boton-retro {
+    background-color: #ffcc00;
+    color: #000000;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 18px;
+    border: 4px outset #ffffff;
+    cursor: pointer;
+}
+
+.boton-bsod {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #0000aa;
+    color: #ffffff;
+    font-family: "Courier New", monospace;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px 18px;
+    border: 4px outset #00ffff;
+    cursor: pointer;
+}
+
+.boton-troll {
+    background-color: #ff0000;
+    color: #ffffff;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 14px 22px;
+    border: 5px outset #ffffff;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.12s ease;
+    max-width: 100%;
+}
+
+.boton-normal:active,
+.boton-retro:active,
+.boton-bsod:active,
+.boton-troll:active {
+    border-style: inset;
+}
+
+.caja-excusa {
+    background-color: #ffffcc;
+    color: #000000;
+    border: 3px dashed #ff0000;
+    padding: 12px;
+    margin: 12px auto;
+    max-width: 640px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.zona-troll {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 2px dashed #00ffff;
+}
+
+.aviso-regalo {
+    color: #ffcc00;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.separador-dorado {
+    border: 0;
+    height: 5px;
+    background-color: #ffff00;
+    margin: 22px 0;
+}
+
+.pie-retro {
+    padding-bottom: 4px;
+}
+
+.texto-contador {
+    font-size: 14px;
+    color: #ffffff;
+    margin: 0 0 8px;
+}
+
+.contador {
+    background-color: #000000;
+    color: #ff0000;
+    font-family: "Courier New", monospace;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 6px 16px;
+    border: 3px inset #808080;
+    display: inline-block;
+    letter-spacing: 3px;
+}
+
+.badges-pie {
+    margin-top: 14px;
+}
+
+.nieve {
+    position: fixed;
+    top: -24px;
+    color: #ffffff;
+    text-shadow: 1px 1px 2px #000000;
+    user-select: none;
+    pointer-events: none;
+    animation: caer linear infinite;
+    z-index: 999;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(105vh) rotate(360deg);
+    }
+}
+
+.bsod-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: #0000aa;
+    color: #ffffff;
+    font-family: "Courier New", monospace;
+    text-align: left;
+    padding: 40px 24px;
+    z-index: 9999;
+    font-size: 18px;
+    line-height: 1.6;
+    overflow-y: auto;
+    cursor: pointer;
+}
+
+.bsod-contenido {
+    max-width: 720px;
+    margin: 40px auto 0;
+}
+
+.bsod-badge {
+    display: inline-block;
+    background-color: #c0c0c0;
+    color: #0000aa;
+    font-weight: bold;
+    padding: 2px 10px;
+}
+
+.bsod-salir {
+    color: #ffff00;
+    font-weight: bold;
+    margin-top: 28px;
+}
+
+@media (max-width: 680px) {
+    body {
+        padding: 8px;
+    }
+
+    .contenedor-cutre {
+        padding: 12px;
+        border-width: 6px;
+        box-shadow: 8px 8px 0px #ff00ff;
+    }
+
+    .cabecera-clasica {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin: 6px 0;
+}
+
+.titulo-carta {
+    color: #ffff00;
+    font-size: 20px;
+    margin: 18px 0 10px;
+}
+
+.zona-botones-inicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin: 14px 0 10px;
+}
+
+.fila-botones-secundarios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.boton-juegos {
+    display: inline-block;
+    background-color: #ffcc00;
+    color: #000000;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 18px;
+    border: 4px outset #ffffff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.boton-juegos:active {
+    border-style: inset;
+}
+
+.barra-volver {
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+.barra-volver a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.cabecera-retro {
+        gap: 8px;
+    }
+
+    .icono-santa {
+        width: 44px;
+        height: 44px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .wordart {
+        font-size: 18px;
+    }
+
+    .caja-seccion {
+        padding: 12px;
+    }
+
+    .caja-seccion h2 {
+        font-size: 18px;
+    }
+
+    .rodillo {
+        width: 82px;
+        height: 60px;
+        font-size: 22px;
+    }
+
+    .marcador-juego {
+        font-size: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    h1,
+    .marquesina-texto,
+    .nieve,
+    .luces-activas span {
+        animation: none !important;
+    }
+}
