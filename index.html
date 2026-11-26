@@ -24,6 +24,22 @@
         </div>
     </div>
 
+    <div id="win95Modal" class="win95-fondo" role="dialog" aria-modal="true" aria-labelledby="win95Titulo" hidden>
+        <div class="win95-ventana">
+            <div class="win95-barra">
+                <span id="win95Titulo">Aviso del Sistema</span>
+                <button type="button" id="win95CerrarX" class="win95-btn-x" aria-label="Cerrar ventana">X</button>
+            </div>
+            <div class="win95-cuerpo">
+                <div class="win95-icono" id="win95Icono">💾</div>
+                <p id="win95Mensaje" class="win95-texto"></p>
+            </div>
+            <div class="win95-pie">
+                <button type="button" id="win95Aceptar" class="win95-btn-ok">Aceptar</button>
+            </div>
+        </div>
+    </div>
+
     <main class="contenedor-cutre">
         <div class="marquesina-barra marquesina-roja">
             <span class="marquesina-texto">
@@ -44,6 +60,17 @@
         <p class="intro-cian">
             Desde el ordenador de <b>Jorge y Miquel</b> os deseamos unas felices fiestas, mucho turrón y que no se caiga <b>PoliformaT</b> el día de la entrega.
         </p>
+
+        <div class="caja-ano-nuevo">
+            <div class="titulo-ano-nuevo">¡¡CUENTA ATRÁS PARA AÑO NUEVO!!</div>
+            <div class="instalador-titulo" id="instaladorTitulo">Instalando Año_Nuevo_2027.exe...</div>
+            <div class="barra-progreso-retro" aria-label="Progreso del año">
+                <div class="barra-progreso-relleno" id="barraAnoNuevo"></div>
+                <span class="barra-progreso-porcentaje" id="porcentajeAnoNuevo">0%</span>
+            </div>
+            <div class="contador-ano-nuevo" id="cuentaAnoNuevo">--d --h --m --s</div>
+            <div class="instalador-estado" id="estadoAnoNuevo">No apagues tu copa durante la actualización</div>
+        </div>
 
         <div class="arbol-ascii" id="arbolNavidad">
 <pre>

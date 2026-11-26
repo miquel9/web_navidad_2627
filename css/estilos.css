@@ -168,8 +168,9 @@ h1 {
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
-    font-size: 26px;
+    font-size: clamp(11px, 2.3vw, 20px);
     font-weight: bold;
+    white-space: nowrap;
     display: inline-block;
 }
 
@@ -572,6 +573,209 @@ h1 {
     margin-top: 28px;
 }
 
+.caja-ano-nuevo {
+    background-color: #000000;
+    border: 5px ridge #ff00ff;
+    box-shadow: 6px 6px 0px #ff0000;
+    padding: 12px 16px;
+    margin: 16px auto;
+    max-width: 520px;
+}
+
+.titulo-ano-nuevo {
+    color: #ffff00;
+    font-size: 16px;
+    font-weight: bold;
+    text-shadow: 2px 2px 0px #ff0000;
+    margin-bottom: 8px;
+}
+
+.instalador-titulo {
+    color: #00ffff;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.barra-progreso-retro {
+    position: relative;
+    background-color: #c0c0c0;
+    border: 3px inset #ffffff;
+    height: 28px;
+    margin: 0 auto 10px;
+    max-width: 420px;
+    overflow: hidden;
+}
+
+.barra-progreso-relleno {
+    height: 100%;
+    width: 0%;
+    background-image: repeating-linear-gradient(
+        to right,
+        #0000aa 0px,
+        #0000aa 14px,
+        #c0c0c0 14px,
+        #c0c0c0 18px
+    );
+    transition: width 0.5s ease;
+}
+
+.barra-progreso-porcentaje {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 1px 1px 0px #000000, -1px -1px 0px #000000;
+}
+
+.instalador-estado {
+    color: #ffcc00;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.contador-ano-nuevo {
+    background-color: #110022;
+    color: #00ff00;
+    font-family: "Courier New", monospace;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    padding: 8px 12px;
+    border: 3px inset #00ffff;
+    text-shadow: 2px 2px 0px #ff00ff;
+    display: inline-block;
+}
+
+.rastro-cursor {
+    position: fixed;
+    pointer-events: none;
+    user-select: none;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    z-index: 9998;
+    animation: desvanecer-rastro 0.65s ease-out forwards;
+}
+
+@keyframes desvanecer-rastro {
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, 10px) scale(0.5);
+    }
+}
+
+.win95-fondo {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 10000;
+}
+
+.win95-fondo[hidden] {
+    display: none;
+}
+
+.win95-ventana {
+    background-color: #c0c0c0;
+    border-top: 3px solid #ffffff;
+    border-left: 3px solid #ffffff;
+    border-right: 3px solid #404040;
+    border-bottom: 3px solid #404040;
+    box-shadow: 6px 6px 0px #000000;
+    width: 100%;
+    max-width: 440px;
+    font-family: "Tahoma", "MS Sans Serif", Arial, sans-serif;
+    color: #000000;
+    text-align: left;
+}
+
+.win95-barra {
+    background: linear-gradient(to right, #000080, #1084d0);
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 4px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.win95-btn-x {
+    background-color: #c0c0c0;
+    color: #000000;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    font-size: 12px;
+    width: 20px;
+    height: 18px;
+    line-height: 14px;
+    padding: 0;
+    border: 2px outset #ffffff;
+    cursor: pointer;
+}
+
+.win95-btn-x:active {
+    border-style: inset;
+}
+
+.win95-cuerpo {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 18px 16px 12px;
+}
+
+.win95-icono {
+    font-size: 32px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.win95-texto {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.45;
+    white-space: pre-line;
+}
+
+.win95-pie {
+    text-align: center;
+    padding: 6px 16px 14px;
+}
+
+.win95-btn-ok {
+    background-color: #c0c0c0;
+    color: #000000;
+    font-family: "Tahoma", "MS Sans Serif", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    min-width: 90px;
+    padding: 5px 18px;
+    border: 2px outset #ffffff;
+    outline: 1px dotted #000000;
+    outline-offset: -4px;
+    cursor: pointer;
+}
+
+.win95-btn-ok:active {
+    border-style: inset;
+}
+
 @media (max-width: 680px) {
     body {
         padding: 8px;
@@ -650,10 +854,6 @@ h1 {
 
     h1 {
         font-size: 24px;
-    }
-
-    .wordart {
-        font-size: 18px;
     }
 
     .caja-seccion {
