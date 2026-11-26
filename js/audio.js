@@ -1,4 +1,3 @@
-/* Sintetizador basico con Web Audio API (asistido puntualmente con IA para frecuencias y envolvente) */
 (function () {
     const AudioContextClass = window.AudioContext || window.webkitAudioContext;
     let contexto = null;
