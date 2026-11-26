@@ -1,4 +1,3 @@
-/* Logica arcade en canvas (asistido puntualmente con IA para escalado tactil y bucle requestAnimationFrame) */
 document.addEventListener("DOMContentLoaded", function () {
     const canvas = document.getElementById("juegoCanvas");
     const ctx = canvas.getContext("2d");
@@ -7,7 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const recordEl = document.getElementById("recordJuego");
     const btnIniciar = document.getElementById("btnIniciarArcade");
 
-    const CLAVE_RECORD = "jorge_miquel_navidad_record";
+    const CLAVE_RECORD = "daetsinf_navidad_record";
     const ANCHO_JUGADOR = 84;
     const ALTO_JUGADOR = 20;
 
