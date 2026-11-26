@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (btnVillancicoFake) {
         btnVillancicoFake.addEventListener("click", function () {
             window.NavidadAudio.pitido(180, 0.25, "sawtooth");
-            alert("JO JO JO! Error 404: Espiritu navideno no encontrado. Vuelve a estudiar para enero. Atentamente: Jorge y Miquel.\n\n(Pista: el villancico que SI funciona esta en la sala de minijuegos)");
+            alert("🎅 JO JO JO! Error 404: Espíritu navideño no encontrado. Vuelve a estudiar para enero. Atentamente: Jorge y Miquel.\n\n(Pista: el villancico que SÍ funciona está en la sala de minijuegos 🕹️)");
         });
     }
 
@@ -58,11 +58,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (btnExcusa && cajaExcusa) {
         const excusas = [
-            "Excusa #1: Un rayo cosmico invirtio un bit en mi repo y borro la rama main.",
-            "Excusa #2: PoliformaT me dio error 504 justo cuando pulse enviar a las 23:59:58.",
-            "Excusa #3: Compilaba perfectamente en la maquina virtual del laboratorio 1E.",
-            "Excusa #4: El WiFi de la escuela decidio tomarse vacaciones de Navidad antes que yo.",
-            "Excusa #5: Hice git commit pero olvide hacer git push antes de cenar polvorones."
+            "Excusa #1: Un rayo cósmico invirtió un bit en mi repo y borró la rama main.",
+            "Excusa #2: PoliformaT me dio error 504 justo cuando pulsé enviar a las 23:59:58.",
+            "Excusa #3: Compilaba perfectamente en la máquina virtual del laboratorio 1E.",
+            "Excusa #4: El WiFi de la escuela decidió tomarse vacaciones de Navidad antes que yo.",
+            "Excusa #5: Hice git commit pero olvidé hacer git push antes de cenar polvorones."
         ];
 
         btnExcusa.addEventListener("click", function () {
@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (btnVirusApuntes) {
         btnVirusApuntes.addEventListener("click", function () {
             window.NavidadAudio.pitido(220, 0.3, "sawtooth");
-            alert("ALERTA DE WINDOWS 95\n\nDescargando 'Apuntes_Aprobados_2026.exe'... 99%...\n\nEs broma! No descargues ejecutables raros, ponte a estudiar (fdo: Jorge y Miquel).");
+            alert("⚠️ ALERTA DE WINDOWS 95 ⚠️\n\nDescargando 'Apuntes_Aprobados_2026.exe'... 99%...\n\n😂 ¡Es broma! No descargues ejecutables raros, ponte a estudiar (fdo: Jorge y Miquel).");
         });
     }
 
@@ -90,7 +90,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 const y = Math.floor(Math.random() * 140) - 70;
                 btnRegalo.style.transform = "translate(" + x + "px, " + y + "px)";
             } else {
-                btnRegalo.textContent = "Vale, ya me dejo pulsar...";
+                btnRegalo.textContent = "😅 Vale, ya me dejo pulsar...";
                 btnRegalo.style.transform = "translate(0px, 0px)";
             }
         }
@@ -98,9 +98,9 @@ document.addEventListener("DOMContentLoaded", function () {
         btnRegalo.addEventListener("mouseenter", escaparBoton);
         btnRegalo.addEventListener("click", function () {
             window.NavidadAudio.pitido(784, 0.28, "sine");
-            alert("FELIZ NAVIDAD DE PARTE DE JORGE Y MIQUEL!\n\nTu regalo es: +10 puntos de karma para los examenes de enero y un abrazo virtual.");
+            alert("🎄 ¡FELIZ NAVIDAD DE PARTE DE JORGE Y MIQUEL! 🎄\n\nTu regalo es: +10 puntos de karma para los exámenes de enero y un abrazo virtual.");
             intentosRegalo = 0;
-            btnRegalo.textContent = "[!] CONSEGUIR 10 EN TODAS LAS ASIGNATURAS [!]";
+            btnRegalo.textContent = "🎁 ¡CONSEGUIR 10 EN TODAS LAS ASIGNATURAS! 🎁";
             btnRegalo.style.transform = "translate(0px, 0px)";
         });
     }
@@ -112,7 +112,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }, 2500);
     }
 
-    const simbolosNieve = ["*", "0", "1", "+"];
+    const simbolosNieve = ["❄", "*", "0", "1", "🎄"];
     setInterval(function () {
         const copo = document.createElement("div");
         copo.className = "nieve";

@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     function actualizarMarcador() {
         puntosEl.textContent = String(puntos);
-        vidasEl.textContent = vidas > 0 ? String(vidas) : "0 (GAME OVER)";
+        vidasEl.textContent = vidas > 0 ? "❤️".repeat(vidas) : "💀";
     }
 
     function dibujarPortada(mensajeSuperior, mensajeInferior) {
@@ -51,8 +51,8 @@ document.addEventListener("DOMContentLoaded", function () {
     function generarObjeto() {
         const catalogo = [
             { texto: "5.0", color: "#00ff00", valor: 10, danio: 0 },
-            { texto: "*", color: "#55ff55", valor: 15, danio: 0 },
-            { texto: "CAFE", color: "#ffff00", valor: 20, danio: 0 },
+            { texto: "🎄", color: "#55ff55", valor: 15, danio: 0 },
+            { texto: "☕", color: "#ffff00", valor: 20, danio: 0 },
             { texto: "4.9", color: "#ff4444", valor: -15, danio: 1 },
             { texto: "SEGFAULT", color: "#ff00ff", valor: -25, danio: 1 }
         ];
@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", function () {
         cancelAnimationFrame(animacionId);
         window.NavidadAudio.pitido(130, 0.45, "sawtooth");
         dibujarPortada(
-            "GAME OVER - PUNTUACION: " + puntos,
+            "GAME OVER - PUNTUACIÓN: " + puntos,
             "Pulsa 'EMPEZAR / REINICIAR PARTIDA' para intentarlo otra vez"
         );
     }
@@ -193,5 +193,5 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     btnIniciar.addEventListener("click", iniciarArcade);
-    dibujarPortada("PULSA 'EMPEZAR / REINICIAR PARTIDA'", "Usa raton, dedo o flechas <- ->");
+    dibujarPortada("PULSA 'EMPEZAR / REINICIAR PARTIDA'", "Usa ratón, dedo o flechas ← →");
 });

@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const textoSlots = document.getElementById("textoSlots");
     const btnTirar = document.getElementById("btnTirarSlots");
 
-    const simbolosSlot = ["5.0", "4.9", "CAFE", "10", "NP", "*"];
+    const simbolosSlot = ["5.0", "4.9", "☕", "10", "NP", "🎄"];
     let girando = false;
 
     function elegirAleatorio() {
@@ -37,16 +37,16 @@ document.addEventListener("DOMContentLoaded", function () {
                 const s3 = slot3.textContent;
 
                 if (s1 === s2 && s2 === s3) {
-                    textoSlots.textContent = "JACKPOT (" + s1 + " " + s2 + " " + s3 + ")! MATRICULA DE HONOR Y TURRON GRATIS!";
+                    textoSlots.textContent = "🎉 ¡JACKPOT (" + s1 + " " + s2 + " " + s3 + ")! ¡MATRÍCULA DE HONOR Y TURRÓN GRATIS!";
                     window.NavidadAudio.pitido(880, 0.35, "sine");
                 } else if (s1 === "4.9" || s2 === "4.9" || s3 === "4.9") {
-                    textoSlots.textContent = ":-( Te ha salido un 4.9... Toca ir a revision con cara de pena.";
+                    textoSlots.textContent = "😭 Te ha salido un 4.9... Toca ir a revisión con cara de pena.";
                     window.NavidadAudio.pitido(160, 0.28, "sawtooth");
                 } else if (s1 === "NP" && s2 === "NP") {
-                    textoSlots.textContent = "Doble NP: necesitas dos cafes de la maquina del 1E antes de enero.";
+                    textoSlots.textContent = "☕ Doble NP: necesitas dos cafés de la máquina del 1E antes de enero.";
                     window.NavidadAudio.pitido(240, 0.2, "triangle");
                 } else {
-                    textoSlots.textContent = "Combinacion mixta: aprobaras si empiezas a estudiar hoy mismo.";
+                    textoSlots.textContent = "📚 Combinación mixta: aprobarás si empiezas a estudiar hoy mismo.";
                     window.NavidadAudio.pitido(523, 0.14, "sine");
                 }
             }
